@@ -1,0 +1,488 @@
+{
+ "winlestia-2-demo": {
+  "plans": [
+   {
+    "src": "t1-fond.mp4",
+    "de": 3.1,
+    "a": 8.5,
+    "texte": "Same desktop. New wallpaper."
+   },
+   {
+    "src": "t2-dock.mp4",
+    "de": 9.2,
+    "a": 13.8,
+    "texte": "Ctrl+F1 opens the dashboard.",
+    "zoom": [
+     [
+      0,
+      1,
+      960,
+      540
+     ],
+     [
+      1.2,
+      1,
+      960,
+      540
+     ],
+     [
+      2.2,
+      1.3,
+      960,
+      300
+     ]
+    ]
+   },
+   {
+    "src": "t3-recherche.mp4",
+    "de": 2.4,
+    "a": 9.6,
+    "texte": "I still misspell app names.",
+    "zoom": [
+     [
+      0.4,
+      1,
+      960,
+      540
+     ],
+     [
+      1.4,
+      1.45,
+      960,
+      260
+     ],
+     [
+      4.4,
+      1.45,
+      960,
+      260
+     ],
+     [
+      5.2,
+      1,
+      960,
+      540
+     ]
+    ]
+   },
+   {
+    "src": "t4-files.mp4",
+    "de": 2.6,
+    "a": 7.6,
+    "texte": "Preview it.",
+    "zoom": [
+     [
+      1,
+      1,
+      960,
+      540
+     ],
+     [
+      2.2,
+      1.25,
+      1000,
+      500
+     ]
+    ]
+   },
+   {
+    "src": "t4-files.mp4",
+    "de": 7.6,
+    "a": 15.6,
+    "texte": "Open both folders.",
+    "zoom": [
+     [
+      0,
+      1.25,
+      1000,
+      500
+     ]
+    ]
+   },
+   {
+    "src": "t6-ocr.mp4",
+    "de": 4.4,
+    "a": 9.6,
+    "texte": "Copy text from a screenshot.",
+    "zoom": [
+     [
+      0.8,
+      1,
+      960,
+      540
+     ],
+     [
+      2,
+      1.4,
+      1000,
+      620
+     ]
+    ]
+   },
+   {
+    "src": "t6-ocr.mp4",
+    "de": 11.8,
+    "a": 20.2,
+    "texte": "Then paste it in a note.",
+    "zoom": [
+     [
+      0,
+      1.4,
+      1000,
+      620
+     ],
+     [
+      1.4,
+      1.2,
+      1000,
+      500
+     ],
+     [
+      4,
+      1.2,
+      1000,
+      500
+     ],
+     [
+      5.2,
+      1.4,
+      1230,
+      420
+     ]
+    ]
+   },
+   {
+    "src": "t8-renommer.mp4",
+    "de": 3.2,
+    "a": 11.6,
+    "texte": "Rename a batch. Check the names first.",
+    "zoom": [
+     [
+      0.2,
+      1,
+      960,
+      540
+     ],
+     [
+      1.4,
+      1.3,
+      960,
+      500
+     ],
+     [
+      5,
+      1.3,
+      960,
+      500
+     ],
+     [
+      6.4,
+      1,
+      960,
+      540
+     ]
+    ]
+   },
+   {
+    "src": "t1-fond.mp4",
+    "de": 14.0,
+    "a": 17.6
+   }
+  ],
+  "fin": [
+   "Winlestia 2.0",
+   "Free and open source for Windows 11",
+   "github.com/lilidoxdev/winlestia"
+  ],
+  "duree_fin": 4
+ },
+ "winlestia-2-demo-sans-lien": {
+  "plans": [
+   {
+    "src": "t1-fond.mp4",
+    "de": 3.1,
+    "a": 8.5,
+    "texte": "Same desktop. New wallpaper."
+   },
+   {
+    "src": "t2-dock.mp4",
+    "de": 9.2,
+    "a": 13.8,
+    "texte": "Ctrl+F1 opens the dashboard.",
+    "zoom": [
+     [
+      0,
+      1,
+      960,
+      540
+     ],
+     [
+      1.2,
+      1,
+      960,
+      540
+     ],
+     [
+      2.2,
+      1.3,
+      960,
+      300
+     ]
+    ]
+   },
+   {
+    "src": "t3-recherche.mp4",
+    "de": 2.4,
+    "a": 9.6,
+    "texte": "I still misspell app names.",
+    "zoom": [
+     [
+      0.4,
+      1,
+      960,
+      540
+     ],
+     [
+      1.4,
+      1.45,
+      960,
+      260
+     ],
+     [
+      4.4,
+      1.45,
+      960,
+      260
+     ],
+     [
+      5.2,
+      1,
+      960,
+      540
+     ]
+    ]
+   },
+   {
+    "src": "t4-files.mp4",
+    "de": 2.6,
+    "a": 7.6,
+    "texte": "Preview it.",
+    "zoom": [
+     [
+      1,
+      1,
+      960,
+      540
+     ],
+     [
+      2.2,
+      1.25,
+      1000,
+      500
+     ]
+    ]
+   },
+   {
+    "src": "t4-files.mp4",
+    "de": 7.6,
+    "a": 15.6,
+    "texte": "Open both folders.",
+    "zoom": [
+     [
+      0,
+      1.25,
+      1000,
+      500
+     ]
+    ]
+   },
+   {
+    "src": "t6-ocr.mp4",
+    "de": 4.4,
+    "a": 9.6,
+    "texte": "Copy text from a screenshot.",
+    "zoom": [
+     [
+      0.8,
+      1,
+      960,
+      540
+     ],
+     [
+      2,
+      1.4,
+      1000,
+      620
+     ]
+    ]
+   },
+   {
+    "src": "t6-ocr.mp4",
+    "de": 11.8,
+    "a": 20.2,
+    "texte": "Then paste it in a note.",
+    "zoom": [
+     [
+      0,
+      1.4,
+      1000,
+      620
+     ],
+     [
+      1.4,
+      1.2,
+      1000,
+      500
+     ],
+     [
+      4,
+      1.2,
+      1000,
+      500
+     ],
+     [
+      5.2,
+      1.4,
+      1230,
+      420
+     ]
+    ]
+   },
+   {
+    "src": "t8-renommer.mp4",
+    "de": 3.2,
+    "a": 11.6,
+    "texte": "Rename a batch. Check the names first.",
+    "zoom": [
+     [
+      0.2,
+      1,
+      960,
+      540
+     ],
+     [
+      1.4,
+      1.3,
+      960,
+      500
+     ],
+     [
+      5,
+      1.3,
+      960,
+      500
+     ],
+     [
+      6.4,
+      1,
+      960,
+      540
+     ]
+    ]
+   },
+   {
+    "src": "t1-fond.mp4",
+    "de": 14.0,
+    "a": 17.6
+   }
+  ],
+  "fin": [
+   "Winlestia 2.0",
+   "Free and open source for Windows 11"
+  ],
+  "duree_fin": 4
+ },
+ "winlestia-2-courte": {
+  "plans": [
+   {
+    "src": "t1-fond.mp4",
+    "de": 3.5,
+    "a": 7.1,
+    "texte": "Same desktop. New wallpaper."
+   },
+   {
+    "src": "t3-recherche.mp4",
+    "de": 3.2,
+    "a": 9.0,
+    "texte": "I still misspell app names.",
+    "zoom": [
+     [
+      0,
+      1.45,
+      960,
+      260
+     ],
+     [
+      3.4,
+      1.45,
+      960,
+      260
+     ],
+     [
+      4.2,
+      1,
+      960,
+      540
+     ]
+    ]
+   },
+   {
+    "src": "t4-files.mp4",
+    "de": 7.0,
+    "a": 13.8,
+    "texte": "Open both folders.",
+    "zoom": [
+     [
+      0,
+      1.25,
+      1000,
+      500
+     ]
+    ]
+   }
+  ],
+  "fin": [
+   "Winlestia 2.0",
+   "Free and open source for Windows 11"
+  ],
+  "duree_fin": 2.6
+ },
+ "boucle-fond": {
+  "plans": [
+   {
+    "src": "t1-fond.mp4",
+    "de": 2.6,
+    "a": 12.1
+   }
+  ]
+ },
+ "boucle-recherche": {
+  "plans": [
+   {
+    "src": "t3-recherche.mp4",
+    "de": 2.4,
+    "a": 9.8,
+    "zoom": [
+     [
+      0,
+      1.3,
+      960,
+      300
+     ],
+     [
+      4.6,
+      1.3,
+      960,
+      300
+     ],
+     [
+      5.4,
+      1,
+      960,
+      540
+     ]
+    ]
+   }
+  ]
+ }
+}
