@@ -72,4 +72,4 @@ def renommer():
         click(1318, 838 + 10, .8); sleep(3.5); shot('renommer-fini')
     key('alt+f4', 1)
 click(1105, 633); sleep(2)
-for n in (sys.argv[1:] or ['survol', 'renommer', 'ocr', 'ocr2']): etape(n, globals()[n])
+for n in (sys.argv[1:] or ['fond', 'dock', 'recherche', 'dossiers', 'reglages', 'survol', 'renommer', 'ocr', 'ocr2']): etape(n, globals()[n])
