@@ -72,4 +72,12 @@ def renommer():
         click(1318, 838 + 10, .8); sleep(3.5); shot('renommer-fini')
     key('alt+f4', 1)
 click(1105, 633); sleep(2)
+# La machine ouvre parfois une fenetre Windows sur le fichier d'echange : on la ferme avant de filmer.
+for t in ('System Properties', 'Performance Options', 'Virtual Memory'): S.run(['taskkill', '/f', '/fi', 'WINDOWTITLE eq ' + t], capture_output=True)
+S.run('taskkill /f /im SystemPropertiesPerformance.exe & taskkill /f /im SystemPropertiesAdvanced.exe', shell=True, capture_output=True)
+# Dates distinctes : l'ordre des fichiers reste le meme a chaque tournage.
+import time
+for i, n in enumerate(('Poster draft.png', 'Print files.zip', 'Brief.txt')): m = time.time() - 900 - 5400 * i; os.utime(LC + '\\' + n, (m, m))
+for i, n in enumerate(sorted(os.listdir(LC + r'\Photos'))): m = time.time() - 7200 - 60 * i; os.utime(LC + '\\Photos\\' + n, (m, m))
+sleep(1); log('fenetres', windows())
 for n in (sys.argv[1:] or ['fond', 'dock', 'recherche', 'dossiers', 'reglages', 'survol', 'renommer', 'ocr', 'ocr2']): etape(n, globals()[n])
