@@ -1,0 +1,8 @@
+DRINKS
+Espresso        2.20
+Flat white      3.40
+Matcha latte    4.10
+
+PASTRIES
+Croissant       1.90
+Lemon tart      3.80

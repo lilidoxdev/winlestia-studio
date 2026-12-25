@@ -1,0 +1,24 @@
+name: studio
+on:
+  workflow_dispatch:
+    inputs:
+      script: {description: script, default: probe.ps1}
+permissions: {contents: read}
+jobs:
+  shoot:
+    runs-on: windows-2025
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installeur public v2.0.0
+        shell: pwsh
+        run: |
+          curl.exe -sSL -o "$env:RUNNER_TEMP\WinlestiaSetup.exe" https://github.com/lilidoxdev/winlestia/releases/download/v2.0.0/WinlestiaSetup.exe
+          $h=(Get-FileHash "$env:RUNNER_TEMP\WinlestiaSetup.exe").Hash
+          if($h -ne 'F382E9529DF7B77A696009F9E6922E2B4E79017A91E0A946EB9DE8E940F6F9CC'){throw "empreinte $h"}
+      - name: Tournage
+        shell: pwsh
+        run: '& "./${{ inputs.script }}"'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: out, path: out, retention-days: 7}
