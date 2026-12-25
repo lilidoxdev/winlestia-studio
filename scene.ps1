@@ -29,7 +29,7 @@ Json $o $pf
 Json @{seenStamp='studio';done=$true} "$data\Caelestia\tutorial.json"
 Json @{city='Lisbon'} "$data\Caelestia\weather.json"
 $pr="$data\profil.json"; $q=if(Test-Path $pr){Get-Content $pr -Raw|ConvertFrom-Json -AsHashtable}else{@{}}; $q['displayName']='Alex'; Json $q $pr
-$n=0; $inst=foreach($i in @(@('horloge',20,20,352,168),@('calendrier',1524,20,352,352),@('systeme',1524,388,352,352),@('stockage',1524,900,352,168))){$n++
+$n=0; $inst=foreach($i in @(@('horloge',20,20,352,168),@('calendrier',1524,20,352,352),@('systeme',1524,388,352,352),@('stockage',1524,906,352,168))){$n++
  @{id="demo$n";packageId="winlestia.$($i[0])";hidden=$false;geometry=@{screen='HyperVMonitor|1920x1080';x=$i[1];y=$i[2];w=$i[3];h=$i[4];nx=0;ny=0;recovered=$false};settings=@{};state=@{}}}
 Json @{version=1;instances=@($inst)} "$data\winjets\instances.json"
 $env:WL_ROOT=$root; $env:WL_OUT=$out
