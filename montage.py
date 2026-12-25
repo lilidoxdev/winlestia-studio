@@ -3,6 +3,7 @@ Lit montage.json : chaque version est une liste de plans {src, de, a, zoom, text
 zoom = [[t, echelle, cx, cy], ...], t en secondes depuis le debut du plan.
 Les prises gardent leur vitesse. Export 60 i/s : les images sources (30 i/s) sont doublees, seuls les recadrages sont en 60."""
 import json, subprocess, sys, os
+from retouche import nettoie
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1920, 1080, 60
 P, O = sys.argv[1], sys.argv[2]
@@ -33,7 +34,7 @@ def pose(im, et, a, coin):
     im.paste(et, (x, y), et); return im
 def images(src, de, a):
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', f'{P}/{src}', '-ss', str(de), '-t', str(a - de), '-vf', 'fps=30', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
-    while len(b := p.stdout.read(W * H * 3)) == W * H * 3: yield Image.frombytes('RGB', (W, H), b)
+    while len(b := p.stdout.read(W * H * 3)) == W * H * 3: yield nettoie(Image.frombytes('RGB', (W, H), b))
 def fin(fond, lignes, t):
     a = lisse(t / .5); base = Image.blend(fond, Image.blend(fond.filter(ImageFilter.GaussianBlur(24)), Image.new('RGB', (W, H), (8, 14, 20)), .72), a)
     c = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(c); y = H / 2 - 70 * (len(lignes) - 1) / 2 - 20
