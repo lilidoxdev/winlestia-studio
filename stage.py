@@ -132,7 +132,7 @@ def place(part, x, y, w, h):
 class Take:
     """with Take('nom'): ... enregistre l'écran réel, sans accélération."""
 
-    def __init__(self, name, fps=60, src='ddagrab'):
+    def __init__(self, name, fps=60, src='gdigrab'):
         self.f, self.fps, self.src = f'{OUT}/{name}.mp4', fps, src
 
     def __enter__(self):

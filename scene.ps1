@@ -29,8 +29,8 @@ Json $o $pf
 Json @{seenStamp='studio';done=$true} "$data\Caelestia\tutorial.json"
 Json @{city='Lisbon'} "$data\Caelestia\weather.json"
 $pr="$data\profil.json"; $q=if(Test-Path $pr){Get-Content $pr -Raw|ConvertFrom-Json -AsHashtable}else{@{}}; $q['displayName']='Alex'; Json $q $pr
-$n=0; $inst=foreach($i in @(@('horloge',1192,60,352,168),@('meteo',1544,60,352,168),@('calendrier',1544,244,352,352),@('systeme',1192,244,336,352),@('stockage',1544,860,352,168))){$n++
- @{id="demo$n";packageId="winlestia.$($i[0])";hidden=$false;geometry=@{screen='';x=$i[1];y=$i[2];w=$i[3];h=$i[4];nx=0;ny=0;recovered=$false};settings=@{};state=@{}}}
+$n=0; $inst=foreach($i in @(@('horloge',36,36,352,168),@('calendrier',1508,36,352,352),@('systeme',1508,404,352,352),@('stockage',1508,880,352,168))){$n++
+ @{id="demo$n";packageId="winlestia.$($i[0])";hidden=$false;geometry=@{screen='HyperVMonitor|1920x1080';x=$i[1];y=$i[2];w=$i[3];h=$i[4];nx=0;ny=0;recovered=$false};settings=@{};state=@{}}}
 Json @{version=1;instances=@($inst)} "$data\winjets\instances.json"
 $env:WL_ROOT=$root; $env:WL_OUT=$out
 if(-not(Get-Command ffmpeg -EA SilentlyContinue)){ choco install ffmpeg -y --no-progress | Select-Object -Last 1; $env:Path="C:\ProgramData\chocolatey\bin;$env:Path" }
